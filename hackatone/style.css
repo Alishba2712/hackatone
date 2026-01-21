@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main{
+    width: 100% !important;
+    height: 100% !important;
+    background-color: #7C4EE4 !important;
+}
+.flo{
+ width: 100% !important;
+    height: 100% !important;
+    background-color: #7C4EE4 !important;
+
+
+}
